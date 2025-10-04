@@ -1,0 +1,71 @@
+/* Geral */
+* { margin: 0; padding: 0; font-family: Verdana, sans-serif;}
+ul { list-style: none; }
+a { text-decoration: none; }
+
+/* Navbar */
+header nav { background-color: #2a6f4a;}
+#navbar { display: flex; justify-content: flex-start; align-items: center; gap: 1rem; padding: 0.5rem 1rem;}
+#navbar li { position: relative;}
+#navbar a { color: #f5f5f5; padding: 0.5rem 1rem; display: flex; align-items: center;}
+.nav-box { width: 8px; height: 8px; background: #91c788; margin-right:0.5rem; border-radius:2px;}
+
+/* Banner Casa Lar */
+#banner { position: relative; text-align: center; color: #fff; margin-bottom: 1rem;}
+#banner img { width: 100%; max-height: 400px; object-fit: cover;}
+.banner-text {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(42,111,74,0.7);
+    padding: 1.5rem;
+    border-radius: 12px;
+    max-width: 90%;
+}
+.banner-text h1 { font-size: 2.5rem; margin-bottom: 0.5rem;}
+.banner-text p { font-size: 1.2rem; margin-bottom: 1rem;}
+.banner-text .btn { background-color: #91c788; color: #fff; padding: .7rem 1.5rem; border-radius: 10px;}
+
+/* RIBBON */
+#ribbon { text-align: center; padding: 1rem; background-color: #cce5cc; color: #1d1d1d; font-size: .9rem;}
+#ribbon a { color: #2a6f4a;}
+
+/* Produto Destaque: Vestidos */
+#main-content { text-align: center; margin: 2rem auto;}
+#main-content #price { color: #2a6f4a; font-weight: bold; margin: 1rem 0;}
+
+/* Wrapper imagem + cores */
+#product-wrapper { display: flex; justify-content: center; align-items: center; gap: 2rem; margin: 1rem auto;}
+#image-picker ul { display: flex; flex-direction: column; gap: 1rem; margin: 0;}
+#image-picker li .color { width: 2rem; height: 2rem; border-radius: 50%; cursor: pointer; border: 2px solid #91c788;}
+#image-picker li .color.selected { outline:3px solid #2a6f4a;}
+#green .color { background-color: #91c788;}
+#golden .color { background-color: #cce5cc;}
+#silver .color { background-color: #a7d9a0;}
+
+#product-image { width: 300px; margin: 0 auto; transition: .5s;}
+#product-image.changing { opacity: .5;}
+#buy-dress-btn { margin-top: 1rem;}
+
+/* Lista dos produtos */
+#products { display: flex; flex-wrap: wrap; justify-content: center; max-width: 1200px; margin: 2rem auto;}
+.product { background: #e6f2e6; border-radius: 10px; padding: 1rem; margin: 1rem; width: 200px; text-align: center; transition: transform .3s;}
+.product:hover { transform: scale(1.05);}
+.product img { max-width: 100%; border-radius: 8px;}
+.price { color: #2a6f4a; font-weight: bold; margin: .5rem 0;}
+.buy-btn { background-color: #2a6f4a; color: #fff; padding: .5rem 1rem; border-radius: 5px; display:inline-block;}
+.buy-btn:hover { background-color: #1d4f33;}
+
+/* Localização Casa Lar */
+#location { text-align: center; margin: 3rem auto;}
+#location h2 { color: #2a6f4a; font-size: 2rem; margin-bottom: .5rem;}
+#location p { margin-bottom: 1rem; font-size: 1rem;}
+#location img { max-width: 90%; height: auto; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: transform .3s; }
+#location img:hover { transform:scale(1.05);}
+
+/* Mensagem de compra */
+#purchase-message { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); justify-content: center; align-items: center;}
+#purchase-message.show { display: flex;}
+.message-box { background: #fff; padding: 2rem; border-radius: 10px; text-align: center; position: relative; max-width: 400px;}
+#close-message { position: absolute; top: 10px; right: 10px; cursor: pointer; font-weight: bold;}
